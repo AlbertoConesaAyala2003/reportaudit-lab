@@ -35,7 +35,7 @@ jobs:
           python -m coverage xml -o coverage.xml
 
       - name: Analizar con SonarQube Cloud
-        uses: SonarSource/sonarqube-scan-action@v7
+        uses: SonarSource/sonarqube-scan-action@v8
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
